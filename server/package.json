@@ -1,0 +1,10 @@
+{
+  "name": "fangqishi-erp-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  }
+}
