@@ -2,13 +2,10 @@
 node_modules/
 web/node_modules/
 
-# 运行时数据库(含真实案件数据,绝不入库)
+# 运行时数据库(二进制/一直变动,不入库;数据内容见 seed/cases.seed.json)
 server/data.db
 server/data.db-shm
 server/data.db-wal
-
-# 真实案件数据(如需备份到私有仓库可单独决定)
-seed/cases.seed.json
 
 # 构建产物
 web/dist/
